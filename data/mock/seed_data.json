@@ -1,0 +1,15 @@
+﻿{
+  "employees": [
+    {"id":1,"name":"Alice Johnson","role":"Frontend Developer","email":"alice.johnson@example.com"},
+    {"id":2,"name":"Bob Smith","role":"Backend Developer","email":"bob.smith@example.com"},
+    {"id":3,"name":"Carla Diaz","role":"Product Manager","email":"carla.diaz@example.com"}
+  ],
+  "tasks": [
+    {"id":101,"title":"Build login page","status":"Completed","employee_id":1,"due_date":"2025-11-15"},
+    {"id":102,"title":"Implement dashboard","status":"In Progress","employee_id":1,"due_date":"2025-11-25"},
+    {"id":103,"title":"API integration","status":"Pending","employee_id":2,"due_date":"2025-12-05"},
+    {"id":104,"title":"Design DB schema","status":"In Progress","employee_id":2,"due_date":"2025-11-30"},
+    {"id":105,"title":"Write requirements","status":"Completed","employee_id":3,"due_date":"2025-11-10"}
+  ]
+}
+
